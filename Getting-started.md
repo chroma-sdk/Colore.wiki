@@ -32,7 +32,7 @@ Chroma SDK does not allow you to access one single device (as far as I know) but
 
 To do that with Colore here is an example for the Keyboard:
 
-Again this can be done without any using but I think it's easier. And map a using makes things easier when you have to work with multiple device types in this case. So I'd add the following at the top of the file:
+Again this can be done without any using but I think it's easier. So I'd add the following at the top of the file:
 
 ``` C#
 using Corale.Colore.Razer.Keyboard;
@@ -73,7 +73,7 @@ While this will work as expected: ``new ColoreColor(255,125,125)``
 ## 5. How do I know which color is currently set on a Key / What if I don't want to set a Key but a specific row/column?
 Internally Colore is storing colors in a Grid.
 This Grid is then send to the Device.
-Instead of using SetKey you can directly edit that Grid which will also causes an update to the device by doing the following:
+Instead of using SetKey you can directly edit that Grid which will also cause an update to the device by doing the following:
 ``Chroma.Instance.Keyboard[Key.A] = ColoreColor.Red;``
 This is the equivalent to SetKey above.
 

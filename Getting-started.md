@@ -19,7 +19,7 @@ Now you change the Event Method like the following:
 private void button1_Click(object sender, EventArgs e)
 {
     // Sets all Chroma devices to red
-    Chroma.Instance.SetAll(CoraleColor.Red);
+    Chroma.Instance.SetAll(ColoreColor.Red);
     //without the usings it will look like that:
     // Corale.Colore.Core.Chroma.Instance.SetAll(Corale.Colore.Core.Color.Red);
 }

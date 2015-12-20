@@ -125,7 +125,9 @@ It depends on the device if it's available or not.
 
 ## 6. What about performance?
 Now it gets a bit more advanced and some people might think it's not actually needed as the SDK is very fast. But I personally love to manage my grids myself. The following example works for every device and if you do an application which does many updates at once I'd recommend it as you can at first set everything before sending it to the Keyboard, Mouse, Mousepad... . As said in point 5 Colore does internally also store a Grid, but everytime you change a Key via SetKey or the index (Keyboard[Key.A]) it sends an update to the Keyboard. That means if you set multiple Keys at once (maybe even update the whole Keyboard) it does many many many requests to the SDK. Better way in my opinion is to set everything in the grid and then update it. That's what the following code does. As all Customs for the different types are called "Custom" it's easier to map them via a using at the top:
-``using MousepadCustom = Corale.Colore.Razer.Mousepad.Effects.Custom;``
+``` C#
+using MousepadCustom = Corale.Colore.Razer.Mousepad.Effects.Custom;
+```
 
 Now the code in your method:
 ``` C#
@@ -142,7 +144,9 @@ private void button1_Click(object sender, EventArgs e)
 ```
 
 The using helps if you now want to also use a Keyboard Custom for example:
-``using KeyboardCustom = Corale.Colore.Razer.Keyboard.Effects.Custom;``
+``` C#
+using KeyboardCustom = Corale.Colore.Razer.Keyboard.Effects.Custom;
+```
 
 ``` C#
 private void button1_Click(object sender, EventArgs e)
@@ -168,7 +172,7 @@ private void button1_Click(object sender, EventArgs e)
 }
 ```
 
-So the random Colors  from point 5. would look like that making instead of many requests to the SDK just one per button click:
+So the random Colors from before will look like the following making instead of many requests to the SDK just one per button click:
 
 ``` C#
 // Create a Random Generator
@@ -189,4 +193,3 @@ for (var r = 0; r < Constants.MaxRows; r++)
 
 Chroma.Instance.Keyboard.SetCustom(keyboardGrid);
 ```
-

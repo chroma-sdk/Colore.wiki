@@ -64,11 +64,27 @@ The following Devices are available:
 As a mousepad doesn't contain a SetKey method take a look at point 5.
 
 ## 4. How to define custom Colors
-You can of course define any color you like when you use "new ColoreColor(1.0, 1.0, 1.0)". The numbers are in the order Red, Green and Blue while 1.0 is full color and 0.0 is nothing. Which makes this White (Red Green and Blue glowing at full bright). You can also use color values which go from 0 - 255 but make sure to use integer and not doubles or floats to call the correct constructor:
+You can of course define any color you like when you use "new ColoreColor(1.0, 1.0, 1.0)". The numbers are in the order Red, Green and Blue while 1.0 is full color and 0.0 is nothing. Which makes this White (Red Green and Blue glowing at full bright). You can also use color values which range from 0 - 255 (the usual color range) but make sure to use or cast your value to "byte" to call the correct constructor. This can cause some trouble if you aren't careful:
 
-This will not work as expected: ``new ColoreColor(255.0,125.0,125.0)``
+While this will work as expected as it's using the byte constructor: ``new ColoreColor(255,125,125)``
+This will **NOT** work as expected: ``new ColoreColor(255.0,125.0,125.0)``
 
-While this will work as expected: ``new ColoreColor(255,125,125)``
+This does work as expected:
+
+``` C#
+int i = 255;
+var color = new ColoreColor((byte)i, (byte)i, (byte)i);
+```
+Result: Color with R=255, G=255, B=255
+
+While this does **NOT** work as expected:
+
+``` C#
+int i = 255;
+var color = new ColoreColor(i, i, i);
+```
+Result: Color with R=1, G=1, B=1
+
 
 ## 5. How do I know which color is currently set on a Key / What if I don't want to set a Key but a specific row/column?
 Internally Colore is storing colors in a Grid.

@@ -1,9 +1,12 @@
-[TeamCity builds][tc]
+[AppVeyor builds][appveyor]
+
+[Travis builds][travis]
 
 [Gitter chat][gitter]
 
 [Chroma on Razer Insider][chroma-insider]
 
-[tc]: http://tc.coralestudios.com/?guest=1
+[appveyor]: https://ci.appveyor.com/project/Corale/colore
+[travis]: https://travis-ci.org/CoraleStudios/Colore
 [gitter]: https://gitter.im/CoraleStudios/Colore
 [chroma-insider]: https://insider.razerzone.com/index.php?forums/razer-chroma-sdk.78/

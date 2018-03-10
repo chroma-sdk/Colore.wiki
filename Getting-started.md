@@ -1,10 +1,18 @@
 ## 1. How to install Colore
+[![NuGet version][ngverbadge]][ng]
+[![MyGet version][mgverbadge]][mg]
+
 The easiest way to include Colore into your project is to rightclick on your C# Project in the Visual Studio Solution Explorer and Choose "Manage NuGet Packages..."
 
 From there you can search online for Packages.
 The NuGet Package manager sadly looks way different depending on the Version of Visual Studio but it should be easy to find Colore.
 Just search for "Colore" and install it.
 After that you should see a Reference being added to "Corale.Colore".
+
+### Pre-release versions
+If you want to test the absolute latest features in Colore, which may not be fully ready for production use yet, you can install pre-release Colore packages from [our MyGet feed][mg]. You can either install a version manually with the commands listed on the page, or add the feed to your NuGet settings: `https://www.myget.org/F/coralestudios/api/v3/index.json`.
+
+Make sure to select the MyGet feed when you are browsing packages in the package manager (or select "All" to see packages from all feeds at once), and to check the "Include pre-releases" checkbox.
 
 ## 2. How to make every Device the same Color
 Now in your Form you can just add a button for example and with a doubleclick it will take you to the Forms Sourcecode and already created an Event for that button when it is clicked.
@@ -209,3 +217,8 @@ for (var r = 0; r < Constants.MaxRows; r++)
 
 Chroma.Instance.Keyboard.SetCustom(keyboardGrid);
 ```
+
+[ng]: https://www.nuget.org/packages/Colore
+[ngverbadge]: https://img.shields.io/nuget/v/Colore.svg
+[mg]: https://www.myget.org/feed/coralestudios/package/nuget/Colore
+[mgverbadge]: https://img.shields.io/myget/coralestudios/vpre/Colore.svg?label=myget

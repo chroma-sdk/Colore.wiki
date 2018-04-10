@@ -1,5 +1,7 @@
 # Getting Started
 
+*This page is for v6.0 of Colore, for the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
+
 ## 1. How to install Colore
 [![NuGet version][ngverbadge]][ng]
 [![MyGet version][mgverbadge]][mg]

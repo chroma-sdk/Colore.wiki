@@ -41,5 +41,5 @@ Server ID: `342761229544194048`
 [coveralls-master-badge]: https://coveralls.io/repos/github/chroma-sdk/Colore/badge.svg
 [codecov-master]: https://codecov.io/gh/chroma-sdk/Colore
 [codecov-master-badge]: https://codecov.io/gh/chroma-sdk/Colore/branch/master/graph/badge.svg
-[codefactor-master]: https://www.codefactor.io/repository/github/chroma-sdk/colore
-[codefactor-master-badge]: https://www.codefactor.io/repository/github/chroma-sdk/colore
+[codefactor-master]: https://www.codefactor.io/repository/github/chroma-sdk/colore/overview/master
+[codefactor-master-badge]: https://www.codefactor.io/repository/github/chroma-sdk/colore/badge/master

@@ -11,32 +11,9 @@ Server ID: `342761229544194048`
 
 -----
 
-<table>
-<tbody>
-<tr>
-<th>Master</th>
-<td><a href="https://ci.appveyor.com/project/Corale/colore/branch/master" title="Build status"><img src="https://ci.appveyor.com/api/projects/status/st3y6fo0jqvhd8cg/branch/master?svg=true" alt="Build status badge"></a></td>
-<td><a href="https://travis-ci.org/chroma-sdk/Colore" title="TravisCI Status"><img src="https://travis-ci.org/chroma-sdk/Colore.svg?branch=master" alt="TravisCI Status badge"></a></td>
-<td><a href="https://ci.appveyor.com/project/Corale/colore/branch/master/tests" title="Test status"><img src="https://img.shields.io/appveyor/tests/corale/Colore/master.svg" alt="Test status badge"></a></td>
-<td><a href="https://coveralls.io/github/chroma-sdk/Colore" title="Coverage"><img src="https://coveralls.io/repos/github/chroma-sdk/Colore/badge.svg" alt="Coverage badge"></a></td>
-<td><a href="https://codecov.io/gh/chroma-sdk/Colore" title="Codecov coverage"><img src="https://codecov.io/gh/chroma-sdk/Colore/branch/master/graph/badge.svg" alt="Codecov coverage badge"></a></td>
-</tr>
-<tr>
-<th>Develop</th>
-<td><a href="https://ci.appveyor.com/project/Corale/colore/branch/develop" title="Build status"><img src="https://ci.appveyor.com/api/projects/status/st3y6fo0jqvhd8cg/branch/develop?svg=true" alt="Build status badge"></a></td>
-<td><a href="https://travis-ci.org/chroma-sdk/Colore" title="TravisCI Status"><img src="https://travis-ci.org/chroma-sdk/Colore.svg?branch=develop" alt="TravisCI Status badge"></a></td>
-<td><a href="https://ci.appveyor.com/project/Corale/colore/branch/develop/tests" title="Test status"><img src="https://img.shields.io/appveyor/tests/corale/Colore/develop.svg" alt="Test status badge"></a></td>
-<td><a href="https://coveralls.io/github/chroma-sdk/Colore?branch=develop" title="Coverage"><img src="https://coveralls.io/repos/github/chroma-sdk/Colore/badge.svg?branch=develop" alt="Coverage badge"></a></td>
-<td><a href="https://codecov.io/gh/chroma-sdk/Colore/branch/develop" title="Codecov coverage"><img src="https://codecov.io/gh/chroma-sdk/Colore/branch/develop/graph/badge.svg" alt="Codecov coverage badge"></a></td>
-</tr>
-</tbody>
-</table>
-
------
-
-| [Master][master] | [![Build status][appveyor-master-badge]][appveyor-master-status] | [![TravisCI Status][travis-master-badge]][travis-master-status] | [![Test status][test-master-badge]][test-master-status] | [![Coverage][coveralls-master-badge]][coveralls-master] | [![Codecov coverage][codecov-master-badge]][codecov-master] |
-|-|-|-|-|-|-|
-| [**Develop**][develop] | [![Build status][appveyor-develop-badge]][appveyor-develop-status] | [![TravisCI Status][travis-develop-badge]][travis-develop-status] | [![Test status][test-develop-badge]][test-develop-status] | [![Coverage][coveralls-develop-badge]][coveralls-develop] | [![Codecov coverage][codecov-develop-badge]][codecov-develop] |
+| [Master][master] | [![Build status][appveyor-master-badge]][appveyor-master-status] | [![TravisCI Status][travis-master-badge]][travis-master-status] | [![Test status][test-master-badge]][test-master-status] | [![Coverage][coveralls-master-badge]][coveralls-master] | [![Codecov coverage][codecov-master-badge]][codecov-master] | [![Codefactor][codefactor-master-badge]][codefactor-master] |
+|-|-|-|-|-|-|-|
+| [**Develop**][develop] | [![Build status][appveyor-develop-badge]][appveyor-develop-status] | [![TravisCI Status][travis-develop-badge]][travis-develop-status] | [![Test status][test-develop-badge]][test-develop-status] | [![Coverage][coveralls-develop-badge]][coveralls-develop] | [![Codecov coverage][codecov-develop-badge]][codecov-develop] | [![Codefactor][codefactor-develop-badge]][codefactor-develop] |
 
 [master]: https://github.com/chroma-sdk/Colore/tree/master
 [develop]: https://github.com/chroma-sdk/Colore/tree/develop
@@ -51,6 +28,8 @@ Server ID: `342761229544194048`
 [coveralls-develop-badge]: https://coveralls.io/repos/github/chroma-sdk/Colore/badge.svg?branch=develop
 [codecov-develop]: https://codecov.io/gh/chroma-sdk/Colore/branch/develop
 [codecov-develop-badge]: https://codecov.io/gh/chroma-sdk/Colore/branch/develop/graph/badge.svg
+[codefactor-develop]: https://www.codefactor.io/repository/github/chroma-sdk/colore/overview/develop
+[codefactor-develop-badge]: https://www.codefactor.io/repository/github/chroma-sdk/colore/badge/develop
 
 [appveyor-master-status]: https://ci.appveyor.com/project/Corale/colore/branch/master
 [appveyor-master-badge]: https://ci.appveyor.com/api/projects/status/st3y6fo0jqvhd8cg/branch/master?svg=true
@@ -62,3 +41,5 @@ Server ID: `342761229544194048`
 [coveralls-master-badge]: https://coveralls.io/repos/github/chroma-sdk/Colore/badge.svg
 [codecov-master]: https://codecov.io/gh/chroma-sdk/Colore
 [codecov-master-badge]: https://codecov.io/gh/chroma-sdk/Colore/branch/master/graph/badge.svg
+[codefactor-master]: https://www.codefactor.io/repository/github/chroma-sdk/colore
+[codefactor-master-badge]: https://www.codefactor.io/repository/github/chroma-sdk/colore

@@ -262,5 +262,5 @@ await chroma.Keyboard.SetCustomAsync(keyboardGrid);
 
 [ng]: https://www.nuget.org/packages/Colore
 [ngverbadge]: https://img.shields.io/nuget/v/Colore.svg
-[mg]: https://www.myget.org/feed/coralestudios/package/nuget/Colore
-[mgverbadge]: https://img.shields.io/myget/coralestudios/vpre/Colore.svg?label=myget
+[mg]: https://www.myget.org/feed/chroma-sdk/package/nuget/Colore
+[mgverbadge]: https://img.shields.io/myget/chroma-sdk/vpre/Colore.svg?label=myget

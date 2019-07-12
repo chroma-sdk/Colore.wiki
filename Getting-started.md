@@ -29,7 +29,7 @@ using ColoreColor = Colore.Data.Color;
 
 Now you change the Event Method like the following:
 ``` C#
-private async void button1_Click(object sender, EventArgs e)
+private async void button1_Click(object sender, RoutedEventArgs e)
 {
     // Sets all Chroma devices to red, the 'chroma' variable should be saved
     // somewhere that is globally accessible to the application.

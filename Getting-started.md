@@ -21,7 +21,7 @@ Make sure to select the MyGet feed when you are browsing packages in the package
 ## 2. How to make every Device the same Color
 Now in your Form you can just add a button for example and with a double-click it will take you to the form's source code and already created an event handler for that button when it is clicked.
 
-At the top of that file you should now include a `using Colore;` otherwise you need to prefix everything with `Colore`. I myself like to also add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
+At the top of that file you should now include a `using Corale.Colore;` otherwise you need to prefix everything with `Colore`. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
 
 ``` C#
 using ColoreColor = Colore.Data.Color;

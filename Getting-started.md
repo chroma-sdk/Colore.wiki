@@ -1,6 +1,6 @@
 # Getting Started
 
-****Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
+***Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
 
 ## 1. How to install Colore
 [![NuGet version][ngverbadge]][ng]

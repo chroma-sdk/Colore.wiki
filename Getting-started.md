@@ -2,11 +2,14 @@
 
 ***Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide (not recommended), [[click here|Getting-started-(v5.2)]].*
 
-## 1. How to install Colore
 [![NuGet version][ngverbadge]][ng]
 [![MyGet version][mgverbadge]][mg]
 
-The easiest way to include Colore into your project is to right click on your C# Project in the Visual Studio Solution Explorer and Choose "Manage NuGet Packages..."
+## 1. Installing Chroma SDK
+Razer Chroma SDK is a C++-tool which allows us to access Chroma devices. It is the backend (*or* unmanaged code) of Colore. It is expected to be automatically installed with Synapse once you plug in a Chroma devices, but in some cases that might not work (see [#263](https://github.com/chroma-sdk/Colore/issues/263#)).
+
+## 2. How to install Colore 
+The easiest way include Colore into your project is to right click on your C# Project in the Visual Studio Solution Explorer and Choose "Manage NuGet Packages..."
 
 From there you can search online for Packages. Be sure to enable Pre-releases or you will not be able to download v.6.00.
 Just search for "Colore" and install it.
@@ -17,7 +20,7 @@ If you want to test the absolute latest features in Colore, which may not be ful
 
 Make sure to select the MyGet feed when you are browsing packages in the package manager (or select "All" to see packages from all feeds at once), and to check the "Include pre-releases" checkbox. The MyGet feed will also include stable versions of Colore when they are released, so you can use it as the sole source for Colore.
 
-## 2. How to make every Device the same Color
+## 3. How to make every Device the same Color
 Now in your Form you can just add a button for example via the toolbox (Ctrl+Alt+X) and with a double-click it will take you to the form's source code and to an already created event handler for that button.
 
 At the top of that file you should now add `using Colore;` to access the elements of the `Colore` namespace without having to prefix so much. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
@@ -70,7 +73,7 @@ For background applications that dynamically enable and disable Chroma features 
 `UninitializeAsync` and `InitializeAsync` methods to control the lifetime. (Note that uninitializing the SDK
 manually this way doesn't always work properly with the SDK, and can sometimes leave it in a weird state.)
 
-## 3. How to access Device Types
+## 4. How to access Device Types
 Chroma SDK does not allow you to access one single device (as far as we know) but you can access Device Types. For example Keyboards, Mouse, Keypads...
 
 To do that with Colore here is an example for the Keyboard:
@@ -110,7 +113,7 @@ The following Devices are available as properties on the `IChroma` instance:
 
 As a mousepad doesn't contain a SetKey method take a look at section 5.
 
-## 4. How to define custom Colors
+## 5. How to define custom Colors
 You can of course define any color you like when you use `new ColoreColor(1.0, 1.0, 1.0)`. The numbers are in the order Red, Green and Blue where 1.0 is full color and 0.0 is nothing. Which makes this White (Red Green and Blue glowing at full bright). You can also use color values which range from 0 - 255 (the usual color range) but make sure to use or cast your value to `byte` to call the correct constructor. This can cause some trouble if you aren't careful:
 
 This will work as expected as it's using the byte constructor: `new ColoreColor(255, 125, 125)`
@@ -133,7 +136,7 @@ var color = new ColoreColor(i, i, i);
 Result: Color with R=1, G=1, B=1
 
 
-## 5. How do I know which color is currently set on a Key / What if I don't want to set a Key but a specific row/column?
+## 6. How do I know which color is currently set on a Key / What if I don't want to set a Key but a specific row/column?
 Internally Colore is storing colors in a Grid.
 This Grid is then send to the Device.
 Instead of using SetKey you can directly edit that Grid which will also cause an update to the device by doing the following:
@@ -188,7 +191,7 @@ The same thing can be archived with `SetPosition`:
 `chroma.Keyboard.SetPositionAsync(1, 4, ColoreColor.Red);`
 It depends on the device if it's available or not.
 
-## 6. What about performance?
+## 7. What about performance?
 Now it gets a bit more advanced and some people might think it's not actually needed as the SDK is very fast. But I personally love to manage my grids myself. The following example works for every device and if you do an application which does many updates at once I'd recommend it as you can at first set everything before sending it to the Keyboard, Mouse, Mousepad... . As said in point 5 Colore does internally also store a Grid, but everytime you change a Key via SetKey or the index (Keyboard[Key.A]) it sends an update to the Keyboard. That means if you set multiple Keys at once (maybe even update the whole Keyboard) it does many many many requests to the SDK. Better way in my opinion is to set everything in the grid and then update it. That's what the following code does.
 
 Now the code in your method:

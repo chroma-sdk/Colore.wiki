@@ -21,9 +21,9 @@ If you want to test the absolute latest features in Colore, which may not be ful
 Make sure to select the MyGet feed when you are browsing packages in the package manager (or select "All" to see packages from all feeds at once), and to check the "Include pre-releases" checkbox. The MyGet feed will also include stable versions of Colore when they are released, so you can use it as the sole source for Colore.
 
 ## 3. How to make every Device the same Color
-Now in your Form you can just add a button for example via the toolbox (Ctrl+Alt+X) and with a double-click it will take you to the form's source code and to an already created event handler for that button.
+Now in your Form you can just add a button via the toolbox (Ctrl+Alt+X) and with a double-click it will take you to the form's source code and to an already created event handler for that button.
 
-At the top of that file you should now add `using Colore;` to access the elements of the `Colore` namespace without having to prefix so much. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
+At the top of that file you should now add `using Colore;` to access the elements of the `Colore` namespace without having to prefix so much. In addition, I myself like to add the following alias at the top to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
 
 ``` C#
 using ColoreColor = Colore.Data.Color;
@@ -44,9 +44,10 @@ private async void button1_Click(object sender, RoutedEventArgs e)
 }
 ```
 
-If you then run your application and click the button you will see that all your chroma devices turned Red.
+If you then run your application and click the button you will see that all your chroma devices turned red.
+What `await` does is waiting for the initializiation of the Chroma SDK to finish before proceding. Methods using `await` not in the last line must be marked ss `async` (asynchronous) and thus allowing the usage of `await` on the method itself. How this works under the hood, is that [Task](https://docs.microsoft.com/dotnet/csharp/programming-guide/concepts/async/) objects are returned instead of return values.
 
-### A note on `ColoreProvider`
+#### A note on `ColoreProvider`
 
 Since version 6.0.0, Colore is designed to be asynchronous and less strict in how it is used.
 This means that the `Chroma` instance is now obtained differently.

@@ -1,6 +1,6 @@
 # Getting Started
 
-***Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
+***Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide (not recommended), [[click here|Getting-started-(v5.2)]].*
 
 ## 1. How to install Colore
 [![NuGet version][ngverbadge]][ng]
@@ -20,7 +20,7 @@ Make sure to select the MyGet feed when you are browsing packages in the package
 ## 2. How to make every Device the same Color
 Now in your Form you can just add a button for example via the toolbox (Ctrl+Alt+X) and with a double-click it will take you to the form's source code and to an already created event handler for that button.
 
-At the top of that file you should now include a `using Corale.Colore;` otherwise you need to prefix everything with `Colore`. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
+At the top of that file you should now add `using Colore.Colore;` otherwise you need to prefix everything with `Colore`. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
 
 ``` C#
 using ColoreColor = Colore.Data.Color;

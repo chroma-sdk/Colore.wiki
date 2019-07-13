@@ -1,6 +1,6 @@
 # Getting Started
 
-*This page is for v6.0 of Colore, for the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
+****Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide, [[click here|Getting-started-(v5.2)]].*
 
 ## 1. How to install Colore
 [![NuGet version][ngverbadge]][ng]
@@ -8,18 +8,17 @@
 
 The easiest way to include Colore into your project is to right click on your C# Project in the Visual Studio Solution Explorer and Choose "Manage NuGet Packages..."
 
-From there you can search online for Packages.
-The NuGet Package manager sadly looks way different depending on the Version of Visual Studio but it should be easy to find Colore.
+From there you can search online for Packages. Be sure to enable Pre-releases or you will not be able to download v.6.00.
 Just search for "Colore" and install it.
-After that you should see a Reference being added to "Colore".
+After that you should see a reference being added to "Colore".
 
-### Pre-release versions
+### Other Pre-release versions
 If you want to test the absolute latest features in Colore, which may not be fully ready for production use yet, you can install pre-release Colore packages from [our MyGet feed][mg]. You can either install a version manually with the commands listed on the page, or add the feed to your NuGet settings: `https://www.myget.org/F/coralestudios/api/v3/index.json`.
 
 Make sure to select the MyGet feed when you are browsing packages in the package manager (or select "All" to see packages from all feeds at once), and to check the "Include pre-releases" checkbox. The MyGet feed will also include stable versions of Colore when they are released, so you can use it as the sole source for Colore.
 
 ## 2. How to make every Device the same Color
-Now in your Form you can just add a button for example and with a double-click it will take you to the form's source code and already created an event handler for that button when it is clicked.
+Now in your Form you can just add a button for example via the toolbox (Ctrl+Alt+X) and with a double-click it will take you to the form's source code and to an already created event handler for that button.
 
 At the top of that file you should now include a `using Corale.Colore;` otherwise you need to prefix everything with `Colore`. In addition, I myself like to add the following to the using statements to make sure I have the correct "Color". Otherwise it might interfere with `System.Drawing`:
 

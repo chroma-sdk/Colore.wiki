@@ -11,7 +11,7 @@ Razer Chroma SDK is a C++-tool which allows us to access Chroma devices. It is t
 ## 2. How to install Colore 
 The easiest way include Colore into your project is to right click on your C# Project in the Visual Studio Solution Explorer and Choose "Manage NuGet Packages..."
 
-From there you can search online for Packages. ***Be sure to enable Pre-releases*** or you will not be able to download v.6.00.
+From there you can search online for Packages. **Be sure to enable Pre-releases** or you will not be able to download v.6.00.
 Just search for "Colore" and install it.
 After that you should see a reference being added to "Colore".
 

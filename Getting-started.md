@@ -1,6 +1,6 @@
 # Getting Started
 
-***Important***: *This page is for v6.0.0 of Colore, which is currently only available as a pre-release. For the v5.2 getting started guide (not recommended), [[click here|Getting-started-(v5.2)]].*
+**Important**: [The canonical version of the getting started guide is the one found on the documentation site](https://chroma-sdk.github.io/Colore/docs/articles/getting-started.html), which has the benefits of linking to relevant parts in the API documentation. This version in the wiki will probably not be kept as up to date as the one found in the regular documentation.
 
 [![NuGet version][ngverbadge]][ng]
 [![MyGet version][mgverbadge]][mg]
